@@ -1,0 +1,18 @@
+{
+  "name": "pdffillsign-ios",
+  "version": "1.0.1",
+  "private": true,
+  "description": "PDF Fill & Sign: Forms — iOS (Capacitor) port of com.mergifystudios.pdffillsign.",
+  "scripts": {
+    "sync": "npx cap sync ios",
+    "open": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/ios": "^7.6.11"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11",
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
