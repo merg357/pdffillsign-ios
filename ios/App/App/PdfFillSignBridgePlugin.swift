@@ -244,9 +244,9 @@ public class PdfFillSignBridgePlugin: CAPPlugin, CAPBridgedPlugin {
         let url = FileManager.default.temporaryDirectory.appendingPathComponent(name)
         do {
             try content.write(to: url, atomically: true, encoding: .utf8)
-            presentShare(items: [url], nil, call)
+            presentShare(items: [url], completion: nil, call)
         } catch {
-            presentShare(items: [content], nil, call)
+            presentShare(items: [content], completion: nil, call)
         }
     }
 
@@ -254,13 +254,13 @@ public class PdfFillSignBridgePlugin: CAPPlugin, CAPBridgedPlugin {
         let name = call.getString("name") ?? "export.txt"
         let base64 = call.getString("base64") ?? ""
         guard let data = Data(base64Encoded: base64) else {
-            presentShare(items: [base64], nil, call)
+            presentShare(items: [base64], completion: nil, call)
             return
         }
         let url = FileManager.default.temporaryDirectory.appendingPathComponent(name)
         do {
             try data.write(to: url, options: .atomic)
-            presentShare(items: [url], nil, call)
+            presentShare(items: [url], completion: nil, call)
         } catch {
             call.resolve()
         }
