@@ -118,7 +118,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
 <header id="appbar">
   <div class="mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 108 108"><rect x="26" y="8" width="56" height="92" rx="7" fill="none" stroke="#fff" stroke-width="6"/><path d="M38,34 L70,34 M38,50 L70,50" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M36,80 C46,64 54,92 64,76 C68,70 72,72 76,74" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg></div>
   <div><div class="t">PDF Fill &amp; Sign</div><div class="s">Fill it. Sign it. Keep it.</div></div>
-  <button id="prochip" data-act="go-more">PRO &middot; $0.99</button>
+  <button id="prochip" class="owned" data-act="go-more">FULL EDITION</button>
 </header>
 <main>
   <section class="view" id="v-home">
@@ -129,7 +129,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     </div></div>
     <button class="btn block" data-act="open-pdf" style="font-size:16.5px">Open a PDF</button>
     <input type="file" id="filepick" accept="application/pdf,.pdf" style="display:none">
-    <div class="strip" style="margin-top:14px"><strong>Your document is never held hostage.</strong> Filling, signing and exporting your own document are always free — no watermark, no save lock, no page limit, no account. Pro adds convenience tools; it never sits between you and your finished PDF.</div>
+    <div class="strip" style="margin-top:14px"><strong>Your document is never held hostage.</strong> Filling, signing and exporting your own document are always included — no watermark, no save lock, no page limit, no account. Every convenience tool is included; nothing sits between you and your finished PDF.</div>
     <div class="card">
       <h2 style="font-family:Sora; font-size:21px">A simple tool that does the job plainly</h2>
       <p>Most PDF apps let you fill a form for free, then charge rent before they will let you save it. This one does not. Open the form, fill the fields the form itself defines, tap to place text or a signature you draw with your finger, and export the completed PDF to wherever you choose.</p>
@@ -140,10 +140,10 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <p class="tiny muted" id="recentnote" style="margin-top:8px"></p>
     </div>
     <div class="grid2">
-      <div class="card" style="margin-bottom:0"><h3>Free</h3><div class="pill" style="margin:8px 0">FREE</div>
-        <p class="small" style="margin:6px 0">&#10003; Open any PDF form<br>&#10003; Fill its fields, checkboxes &amp; choices<br>&#10003; Draw &amp; place a signature<br>&#10003; Add text at a tap<br>&#10003; Export the finished PDF — always<br>&#10003; Recent list of 3 documents</p></div>
-      <div class="card" style="margin-bottom:0"><h3>Pro</h3><div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">$0.99 &middot; ONE TIME</div>
-        <p class="small" style="margin:6px 0">&#10003; Unlimited recent documents<br>&#10003; Saved signature profiles<br>&#10003; Text palette: sizes &amp; colors<br>&#10003; Date stamp at a tap<br>&#10003; Refill templates — reuse your answers</p></div>
+      <div class="card" style="margin-bottom:0"><h3>Included</h3><div class="pill" style="margin:8px 0">EVERYTHING INCLUDED</div>
+        <p class="small" style="margin:6px 0">&#10003; Open any PDF form<br>&#10003; Fill its fields, checkboxes &amp; choices<br>&#10003; Draw &amp; place a signature<br>&#10003; Add text at a tap<br>&#10003; Export the finished PDF — always<br>&#10003; Unlimited recent documents</p></div>
+      <div class="card" style="margin-bottom:0"><h3>Also included</h3><div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">FULL EDITION</div>
+        <p class="small" style="margin:6px 0">&#10003; Saved signature profiles<br>&#10003; Text palette: sizes &amp; colors<br>&#10003; Date stamp at a tap<br>&#10003; Refill templates — reuse your answers<br>&#10003; No in-app purchases, nothing held back</p></div>
     </div>
     <div class="card"><h3>How to use PDF Fill &amp; Sign</h3>
       <ol class="howto">
@@ -151,7 +151,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
         <li>In <strong>Fields</strong>, type into the form's own fields — text boxes, checkboxes, choices and dropdowns appear exactly as the form defines them.</li>
         <li>Use <strong>Sign</strong> to draw your signature once, then tap the page where it belongs. Use <strong>Text</strong> for anything the form forgot to ask.</li>
         <li>Check the page preview — it shows the document exactly as it will be saved.</li>
-        <li>Tap <strong>Export</strong> and choose where the finished PDF goes. Exporting is always free.</li>
+        <li>Tap <strong>Export</strong> and choose where the finished PDF goes. Exporting is always included.</li>
       </ol>
     </div>
     <div class="strip"><strong>Honest note.</strong> This is a simple on-device tool, not an e-signature service: a signature here is a picture of your handwriting placed on the page, and the app makes no promise that anyone will accept it. For documents that need a certified e-signature service, use one — this is a simple on-device tool.</div>
@@ -224,7 +224,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
 
       <div class="card" id="panel-export" style="display:none">
         <h3>Export the finished PDF</h3>
-        <p class="small" style="margin-top:4px">Exporting is always free — your filled document is never held hostage.</p>
+        <p class="small" style="margin-top:4px">Exporting is always included — your filled document is never held hostage.</p>
         <div class="kv"><span>Flatten form fields into the page</span><button class="btn ghost sm" data-act="flatten-toggle" id="flattenbtn">On</button></div>
         <p class="tiny muted">Flattened fields can no longer be edited in other apps, and their values become part of the page. Leave it off to keep the form fillable.</p>
         <button class="btn block" data-act="export-pdf" style="margin-top:10px">Export PDF</button>
@@ -240,24 +240,22 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
   </section>
 
   <section class="view" id="v-more">
-    <div class="card"><h3 id="prohead">PDF Fill &amp; Sign Pro</h3>
-      <p class="small" id="prodesc">One payment of $0.99. No subscription, no account, nothing recurring.</p>
-      <div id="profeatures" class="small" style="margin:8px 0">&#10003; Unlimited recent documents<br>&#10003; Saved signature profiles — draw once, reuse everywhere<br>&#10003; Text palette: sizes and colors for placed text<br>&#10003; Date stamp at a tap<br>&#10003; Refill templates — save a form's answers and refill a fresh copy in seconds<br><span class="muted">Filling, signing and exporting stay free for everyone, forever.</span></div>
-      <button class="btn block" id="buybtn" data-act="buy">Unlock Pro &middot; $0.99</button>
-      <button class="btn ghost block" id="restorebtn" data-act="restore-purchase" style="margin-top:8px">Restore purchase</button>
+    <div class="card"><h3 id="prohead">PDF Fill &amp; Sign — Full Edition</h3>
+      <p class="small" id="prodesc">Everything is included. No in-app purchases, nothing held back.</p>
+      <div id="profeatures" class="small" style="margin:8px 0">&#10003; Unlimited recent documents<br>&#10003; Saved signature profiles — draw once, reuse everywhere<br>&#10003; Text palette: sizes and colors for placed text<br>&#10003; Date stamp at a tap<br>&#10003; Refill templates — save a form's answers and refill a fresh copy in seconds<br><span class="muted">Filling, signing and exporting are included for everyone.</span></div>
       <p class="tiny muted" id="billingnote" style="margin-top:10px"></p>
     </div>
-    <div class="card"><h3>Signature profiles <span class="pill" style="margin-left:6px">PRO</span></h3>
+    <div class="card"><h3>Signature profiles <span class="pill" style="margin-left:6px">INCLUDED</span></h3>
       <p class="small muted">Signatures you save live only in this app's private storage on your phone.</p>
       <button class="btn ghost block" data-act="go-signatures" style="margin-top:8px">Manage signatures</button>
     </div>
-    <div class="card"><h3>Refill templates <span class="pill" style="margin-left:6px">PRO</span></h3>
+    <div class="card"><h3>Refill templates <span class="pill" style="margin-left:6px">INCLUDED</span></h3>
       <p class="small muted">A template stores the field answers you typed — never the document itself.</p>
       <button class="btn ghost block" data-act="go-templates" style="margin-top:8px">Manage templates</button>
     </div>
     <div class="card"><h3>Settings</h3>
       <div class="kv"><span>Appearance</span><button class="btn ghost sm" data-act="theme" id="themebtn">Dark</button></div>
-      <div class="kv"><span>Pro status</span><span id="prostatus">Free</span></div>
+      <div class="kv"><span>Edition</span><span id="prostatus">Full edition — included</span></div>
       <div class="kv"><span>Privacy</span><button class="btn ghost sm" data-act="privacy-open">What this app stores</button></div>
     </div>
     <div class="card"><h3>About this app</h3>
@@ -287,7 +285,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
   <section class="view" id="v-privacy">
     <div class="backbar"><button class="backbtn" data-act="back"><span class="chev">&#8249;</span> More</button></div>
     <div class="card"><h3>What PDF Fill &amp; Sign stores</h3>
-      <p class="small">Only what you make, stored only on this phone: the recent list (file names, dates and page counts — never the documents), signatures you choose to save as profiles, refill templates (the field answers you typed, only when you save one), your display preference, and your Pro state.</p>
+      <p class="small">Only what you make, stored only on this phone: the recent list (file names, dates and page counts — never the documents), signatures you choose to save as profiles, refill templates (the field answers you typed, only when you save one), and your display preference.</p>
       <p class="small"><strong>Nothing is collected.</strong> The app has no internet permission and contains no analytics, no advertising, no crash reporting and no third-party tracking. There is no account and no sign-up, and we operate no server for this app. A document you open is held in memory while you work and is gone when you close it; a temporary copy used to draw the page preview is deleted as soon as the document closes.</p>
       <p class="small">An exported PDF is created only when you tap Export, and it goes only where you choose in the system save dialog. &ldquo;Erase everything&rdquo; deletes all local data immediately; uninstalling the app removes everything.</p>
       <p class="small">Full policy: mergifystudios.com/pdffillsign/privacy.html</p>
@@ -354,8 +352,8 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
    item is exact. The recent list stores names + dates + page counts
    only — never document content. Refill templates store field values
    the user typed, only when the user saves one (Pro).
-   Pro: localStorage 'pdffillsign_pro' === '1' + '_src'
-   ('purchase'). Pro is granted by purchase only on this platform. */
+   Full edition: every feature is included in this paid-upfront
+   build; there are no in-app purchases and nothing is held back. */
 
 var LS='pdffillsign_v1', LSP='pdffillsign_pro', LSPS='pdffillsign_pro_src', LSSIG='pdffillsign_sigs', LSTPL='pdffillsign_templates';
 var FREE_RECENTS=3, MAX_RECENTS=50;
@@ -374,7 +372,7 @@ function loadList(key){try{var v=JSON.parse(localStorage.getItem(key));return Ar
 function saveList(key,v){try{localStorage.setItem(key,JSON.stringify(v))}catch(e){}}
 function sigProfiles(){return loadList(LSSIG)}
 function templates(){return loadList(LSTPL)}
-function isPro(){try{return localStorage.getItem(LSP)==='1'}catch(e){return false}}
+function isPro(){return true}
 function proSrc(){try{return localStorage.getItem(LSPS)||''}catch(e){return ''}}
 function setPro(v,src){try{localStorage.setItem(LSP,v?'1':'0');if(v&&src)localStorage.setItem(LSPS,src)}catch(e){}}
 function $(id){return document.getElementById(id)}
@@ -388,10 +386,10 @@ function u8ToB64(u8){var s='';var CH=0x8000;for(var i=0;i<u8.length;i+=CH){s+=St
 function b64ToU8(b64){var s=atob(b64);var u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u}
 
 
-/* ---------------- billing (native pushes state) ---------------- */
+/* ---------------- billing (removed: paid-upfront full edition) ---------------- */
 window.__billing=null;
 window.__setInsets=function(t,b){try{var r=document.documentElement.style;r.setProperty('--sat',(t|0)+'px');r.setProperty('--sab',(b|0)+'px')}catch(e){}};
-window.__onBilling=function(json){try{window.__billing=JSON.parse(json);if(window.__billing.owned)setPro(true,'purchase');renderMore();renderProChip()}catch(e){}};
+window.__onBilling=function(json){};
 window.__onNativeResume=function(){render()};
 window.__onPdfSaved=function(ok){toast(ok?'PDF saved — it is yours, in the place you chose':'Save cancelled — nothing was written');};
 
@@ -624,7 +622,7 @@ function renderAll(){renderHome(); renderDoc(); renderMore(); renderProChip();
 function render(){renderAll()}
 function renderProChip(){
   var chip=$('prochip');
-  if(isPro()){chip.textContent='PRO · OWNED';chip.classList.add('owned')}else{chip.textContent='PRO · $0.99';chip.classList.remove('owned')}
+  chip.textContent='FULL EDITION';chip.classList.add('owned')
 }
 function fmtDate(iso){try{return new Date(iso).toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'})}catch(e){return ''}}
 function renderHome(){
@@ -638,7 +636,7 @@ function renderHome(){
         +'<span class="tiny muted">name only —<br>no copy kept</span></div>';
     }).join('');
   }
-  $('recentnote').textContent=isPro()?'Pro: unlimited recent documents.':'Free: the 3 most recent documents are remembered.'+(S.recents.length>=FREE_RECENTS?' Older names roll off.':'');
+  $('recentnote').textContent='Unlimited recent documents are included.';
 }
 
 function addRecent(name,pages){
@@ -776,9 +774,8 @@ function renderSignPanel(){
   var box=$('signpro');
   var profs=sigProfiles();
   if(!isPro()){
-    box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Signature profiles are Pro</strong></p>'
-      +'<p class="small muted" style="margin:0 0 10px">Save signatures once and reuse them on every form — $0.99, one time. Drawing a fresh signature stays free.</p>'
-      +'<button class="btn" data-act="go-more">See Pro</button></div>';
+    box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Signature profiles are included</strong></p>'
+      +'<p class="small muted" style="margin:0 0 10px">Save signatures once and reuse them on every form — everything is included.</p></div>';
   } else if(!profs.length){
     box.innerHTML='<p class="small muted">No saved profiles yet. Draw a signature and save it as a profile to reuse it here.</p>';
   } else {
@@ -793,8 +790,8 @@ function renderSignPanel(){
 function renderTextPanel(){
   var box=$('textpalette');
   if(!isPro()){
-    box.innerHTML='<div class="lock" style="margin-top:12px"><p style="margin:0 0 8px"><strong>Text palette is Pro</strong></p>'
-      +'<p class="small muted" style="margin:0">Free placing uses 14 pt ink-black text. Pro adds sizes and colors — $0.99, one time.</p></div>';
+    box.innerHTML='<div class="lock" style="margin-top:12px"><p style="margin:0 0 8px"><strong>Text palette is included</strong></p>'
+      +'<p class="small muted" style="margin:0">Sizes and colors for placed text are included — everything is open.</p></div>';
     return;
   }
   var sizes=TEXT_SIZES.map(function(s){return '<option value="'+s+'"'+(DE.textSize===s?' selected':'')+'>'+s+' pt</option>'}).join('');
@@ -806,9 +803,8 @@ function renderTextPanel(){
 function renderStampPanel(){
   var box=$('stampbody');
   if(!isPro()){
-    box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Date stamp is Pro</strong></p>'
-      +'<p class="small muted" style="margin:0 0 10px">Stamp today&rsquo;s date anywhere on the page with one tap — $0.99, one time.</p>'
-      +'<button class="btn" data-act="go-more">See Pro</button></div>';
+    box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Date stamp is included</strong></p>'
+      +'<p class="small muted" style="margin:0 0 10px">Stamp today&rsquo;s date anywhere on the page with one tap — included.</p></div>';
     return;
   }
   box.innerHTML='<p class="small" style="margin-top:4px">Tap the page to stamp <strong>'+esc(todayStr())+'</strong> there, in 12 pt ink.</p>';
@@ -820,8 +816,8 @@ function renderExportPanel(){
   $('exportnote').textContent=d?('Exports "'+d.name.replace(/\.pdf$/i,'')+'-filled.pdf". The original file is never changed.'):'';
   var box=$('refillbox');
   if(!isPro()){
-    box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Refill templates are Pro</strong></p>'
-      +'<p class="small muted" style="margin:0">Save this form&rsquo;s answers and refill a fresh copy in seconds — $0.99, one time.</p></div>';
+    box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Refill templates are included</strong></p>'
+      +'<p class="small muted" style="margin:0">Save this form&rsquo;s answers and refill a fresh copy in seconds — included.</p></div>';
     return;
   }
   var tpls=templates();
@@ -843,22 +839,16 @@ function renderPlaced(){
 }
 
 function renderMore(){
-  var pro=isPro();
-  $('buybtn').style.display=pro?'none':'';
-  $('restorebtn').style.display=pro?'none':'';
-  $('prohead').textContent=pro?'Pro is yours':'PDF Fill & Sign Pro';
-  $('prodesc').textContent=pro
-    ? 'Unlocked with your purchase — permanently. Thank you.'
-    : 'One payment of $0.99. No subscription, no account, nothing recurring.';
-  $('prostatus').textContent=pro?'Pro — purchased':'Free';
-  var b=window.__billing;
-  $('billingnote').textContent=b?('Store status: '+b.status+(b.price?' · Pro price '+b.price:'')+(b.debug?' · '+b.debug:'')):'';
+  $('prohead').textContent='PDF Fill & Sign — Full Edition';
+  $('prodesc').textContent='Everything is included. No in-app purchases, nothing held back.';
+  $('prostatus').textContent='Full edition — included';
+  $('billingnote').textContent='';
   renderSignatures(); renderTemplates();
 }
 function renderSignatures(){
   var box=$('sigmanager'); if(!box)return;
   var profs=sigProfiles();
-  if(!isPro()){box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Signature profiles are Pro</strong></p><p class="small muted" style="margin:0 0 10px">Draw once, save it, and place it on any form — $0.99, one time.</p><button class="btn" data-act="go-more">See Pro</button></div>';return}
+  if(!isPro()){box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Signature profiles are included</strong></p><p class="small muted" style="margin:0 0 10px">Draw once, save it, and place it on any form — included.</p></div>';return}
   if(!profs.length){box.innerHTML='<p class="small muted" style="margin:4px 0">No profiles yet. Open a document, draw a signature, and choose “Save as a profile”.</p>';return}
   box.innerHTML=profs.map(function(p){
     var prev=p.kind==='draw'?'<img class="sigthumb" src="'+p.png+'" alt="">':'<span style="font-family:\'Times New Roman\',serif; font-style:italic; font-size:24px">'+esc(p.text)+'</span>';
@@ -869,7 +859,7 @@ function renderSignatures(){
 function renderTemplates(){
   var box=$('tplmanager'); if(!box)return;
   var tpls=templates();
-  if(!isPro()){box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Refill templates are Pro</strong></p><p class="small muted" style="margin:0 0 10px">Save a form&rsquo;s answers once; refill fresh copies in seconds — $0.99, one time.</p><button class="btn" data-act="go-more">See Pro</button></div>';return}
+  if(!isPro()){box.innerHTML='<div class="lock"><p style="margin:0 0 8px"><strong>Refill templates are included</strong></p><p class="small muted" style="margin:0 0 10px">Save a form&rsquo;s answers once; refill fresh copies in seconds — included.</p></div>';return}
   if(!tpls.length){box.innerHTML='<p class="small muted" style="margin:4px 0">No templates yet. Fill a form, then use “Save this form&rsquo;s answers as a template” in its Export panel.</p>';return}
   box.innerHTML=tpls.map(function(t){
     var n=Object.keys(t.values||{}).length;
@@ -903,7 +893,7 @@ function stageTap(ev){
     var size=isPro()?DE.textSize:14, color=isPro()?DE.textColor:'#1A1A1A';
     Engine.placeText(d.page,anchor,txt,size,color,'helv').then(function(){afterPlacement('Text placed')});
   } else if(d.mode==='stamp'){
-    if(!isPro()){toast('Date stamp is Pro');return}
+    if(!isPro()){toast('Date stamp is included');return}
     Engine.placeText(d.page,anchor,todayStr(),12,'#1A1A1A','stamp').then(function(){afterPlacement('Date stamped')});
   }
 }
@@ -973,8 +963,8 @@ document.addEventListener('click',function(e){
   else if(act==='export-pdf'){doExport()}
   else if(act==='placed-remove'){if(Engine.removePlacement(el.dataset.id)){renderDoc(); refreshPreview(false); toast('Removed')}}
   else if(act==='draw-open'){openSheet('sheet-draw'); drawInit();
-    $('draw-save-note').textContent=isPro()?'Saved profiles live only in this app on your phone.':'Profiles are Pro — drawing for this document stays free.';
-    $('draw-name').disabled=!isPro()}
+    $('draw-save-note').textContent='Saved profiles live only in this app on your phone.';
+    $('draw-name').disabled=false}
   else if(act==='draw-close')closeSheets();
   else if(act==='draw-clear')drawClear();
   else if(act==='draw-use'){
@@ -984,7 +974,7 @@ document.addEventListener('click',function(e){
     closeSheets(); renderSignPanel(); toast('Signature ready — tap the page to place it');
   }
   else if(act==='draw-save-profile'){
-    if(!isPro()){toast('Signature profiles are Pro');return}
+    if(!isPro()){toast('Signature profiles are included');return}
     if(!drawHas){toast('Draw your signature first');return}
     var nm2=$('draw-name').value.trim()||'Signature';
     var profs=sigProfiles(); var url2=drawDataUrl();
@@ -1035,8 +1025,6 @@ document.addEventListener('click',function(e){
     askConfirm('Delete this refill template?','The saved answers will be removed from this phone.','Delete',function(){
       saveList(LSTPL, templates().filter(function(x){return x.id!==id3})); renderAll(); toast('Template deleted')});
   }
-  else if(act==='buy'){try{if(window.BillingBridge)BillingBridge.buy()}catch(x){}}
-  else if(act==='restore-purchase'){try{if(window.BillingBridge)BillingBridge.restore()}catch(x){} toast('Checking your purchases…')}
   else if(act==='theme'){S.theme=(S.theme==='light'?'dark':'light'); save(); renderAll()}
   else if(act==='erase'){askConfirm('Erase everything?','The recent list, saved signatures, refill templates and settings on this phone will be deleted immediately. Exported PDFs are not touched.','Erase everything',function(){
     try{localStorage.removeItem(LS); localStorage.removeItem(LSSIG); localStorage.removeItem(LSTPL)}catch(x){}
@@ -1083,8 +1071,7 @@ $('stage').addEventListener('click',function(e){
   stageTap(e);
 });
 
-/* Billing state on load */
-try{if(window.BillingBridge){var st=JSON.parse(BillingBridge.getState()); window.__billing=st; if(st.owned)setPro(true,'purchase')}}catch(e){}
+/* Paid-upfront full edition: no billing state on load. */
 
 renderAll();
 showOnly('home');
