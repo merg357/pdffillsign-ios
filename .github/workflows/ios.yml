@@ -100,6 +100,7 @@ jobs:
           rm -f "$RUNNER_TEMP/dist.p12"
           mkdir -p ~/Library/MobileDevice/"Provisioning Profiles"
           echo "$BUILD_PROVISION_PROFILE_BASE64" | base64 --decode > ~/Library/MobileDevice/"Provisioning Profiles"/"$PROFILE_UUID".mobileprovision
+          PROFILE_NAME_XML=$(printf '%s' "$PROFILE_NAME" | sed -e 's/&/\&amp;/g' -e 's/</\&lt;/g' -e 's/>/\&gt;/g')
           cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -112,7 +113,7 @@ jobs:
             <key>manageAppVersionAndBuildNumber</key><false/>
             <key>provisioningProfiles</key>
             <dict>
-              <key>com.mergifystudios.pdffillsign</key><string>${PROFILE_NAME}</string>
+              <key>com.mergifystudios.pdffillsign</key><string>${PROFILE_NAME_XML}</string>
             </dict>
           </dict>
           </plist>
